@@ -52,8 +52,24 @@ end
 skills.each do |skill|
   puts "How do you fill about #{skill}?"
   puts "fill your answer here"
-  answer = gets.chomp
-  puts "You said '#{answer}' about #{skill}. Interesting!"
-  puts "_" * 20
+ # answer = gets.chomp
+  #puts "You said '#{answer}' about #{skill}. Interesting!"
+  #puts "_" * 20
 
 end
+
+
+
+class User
+  def initialize(name, role)
+    @name = name
+    @role = role
+  end
+
+  def info
+    "#{@name} is a #{@role}"
+  end
+end
+
+user = User.new("Abel", "backend dev")
+puts user.info
